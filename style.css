@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+    background: #0d0d0f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Animated Gradient Shapes */
+.shape {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.7;
+    animation: float 8s ease-in-out infinite alternate;
+}
+
+.shape1 {
+    width: 350px;
+    height: 350px;
+    background: #ff00e0;
+    top: -80px;
+    left: -70px;
+}
+
+.shape2 {
+    width: 300px;
+    height: 300px;
+    background: #00e5ff;
+    bottom: -60px;
+    right: -50px;
+    animation-delay: 1s;
+}
+
+.shape3 {
+    width: 250px;
+    height: 250px;
+    background: #7d5fff;
+    top: 40%;
+    left: 60%;
+    animation-delay: 2s;
+}
+
+@keyframes float {
+    0%   { transform: translate(0, 0); }
+    100% { transform: translate(40px, -40px); }
+}
+
+/* Login Card */
+.login-card {
+    position: relative;
+    width: 380px;
+    padding: 45px 35px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 35px rgba(255, 255, 255, 0.1);
+    z-index: 10;
+}
+
+.login-card h2 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 35px;
+    letter-spacing: 1px;
+    font-size: 28px;
+}
+
+/* Input Fields */
+.input-box {
+    position: relative;
+    margin-bottom: 28px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px 10px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(255,255,255,0.3);
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-box input:focus {
+    border-bottom-color: #00eaff;
+}
+
+.input-box label {
+    position: absolute;
+    left: 10px;
+    top: 12px;
+    color: #bbbbbb;
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+
+.input-box input:focus + label,
+.input-box input:valid + label {
+    top: -10px;
+    font-size: 12px;
+    color: #00eaff;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #00e5ff, #ff00e0);
+    color: #000;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(0, 238, 255, 0.4);
+}

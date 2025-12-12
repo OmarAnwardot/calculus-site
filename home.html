@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculus Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="page-container">
+
+        <h1 class="title">Welcome to the Ultimate Calculus Calculator</h1>
+
+        <p class="subtitle">Solve Derivatives, Integrals & Limits Instantly</p>
+
+        <div class="scientists">
+            <div class="card">
+                <h3>Isaac Newton</h3>
+                <p>Founder of Calculus</p>
+            </div>
+
+            <div class="card">
+                <h3>Gottfried Leibniz</h3>
+                <p>Pioneer of Differential Calculus</p>
+            </div>
+
+            <div class="card">
+                <h3>Joseph-Louis Lagrange</h3>
+                <p>Genius of Analytical Mechanics</p>
+            </div>
+        </div>
+
+        <div class="calc-box">
+            <input type="text" id="expression" placeholder="Enter derivative, integral or limit..." />
+            <button onclick="calculate()">Calculate</button>
+        </div>
+
+        <p id="result"></p>
+
+        <button class="logout-btn" onclick="logout()">Logout</button>
+
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-auth.js"></script>
+    <script src="firebase.js"></script>
+</body>
+</html>
